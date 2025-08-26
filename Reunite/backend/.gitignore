@@ -1,0 +1,26 @@
+# Node modules
+Reunite/frontend/node_modules/
+node_modules/
+
+# Python virtual environment
+Reunite/backend/venv/
+venv/
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Upload folders
+Reunite/backend/uploads/
+uploads/
+
+# IDE files
+.vscode/
+.DS_Store
+__MACOSX/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
